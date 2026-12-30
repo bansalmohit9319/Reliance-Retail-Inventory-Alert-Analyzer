@@ -1,4 +1,4 @@
-**Reliance Retail Inventory Alert Analyzer**
+*Reliance Retail Inventory Alert Analyzer*
 
 A Data-Driven Inventory Monitoring and Operational Alert Management System
 
@@ -14,7 +14,7 @@ The project also introduces a rule-based priority classification system and AI-r
 
 Dataset Note: This is an educational portfolio project built using fictional training datasets. It is not connected to Reliance Retail's actual internal systems or business data.
 
-Project Objectives
+**Project Objectives**
 
 The main objectives of this project are:
 
@@ -38,7 +38,7 @@ Export structured reports for operational review.
 
 Create AI-ready prompts to support future intelligent automation.
 
-Technologies & Tools
+**Technologies & Tools**
 
 Technology
 
@@ -85,7 +85,7 @@ Git & GitHub
 Version control and project documentation
 
 
-Project Workflow
+***Project Workflow***
 
 The project follows a structured, milestone-based analytics workflow.
 
@@ -214,7 +214,7 @@ Prepare sales exception and data validation reports.
 Export reports into CSV format for business teams.
 
 
- Business Value
+*** Business Value***
 
 This project demonstrates how data analytics can support retail inventory operations.
 
