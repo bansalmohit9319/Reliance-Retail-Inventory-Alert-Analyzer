@@ -1,4 +1,4 @@
-Reliance Retail Inventory Alert Analyzer
+**Reliance Retail Inventory Alert Analyzer**
 
 A Data-Driven Inventory Monitoring and Operational Alert Management System
 
